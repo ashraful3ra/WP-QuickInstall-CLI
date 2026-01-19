@@ -1,0 +1,4 @@
+# Ignore local config or logs
+error_log
+.DS_Store
+php_error.log
