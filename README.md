@@ -1,4 +1,4 @@
-# 🚀 WordPress Auto-Installer (WP-CLI Based)
+# 🚀 WordPress Autoer (WP-CLI Based)
 
 This script allows you to install WordPress on your dedicated server or VPS with just one click, without any Softaculous license (Softaculous License Inactive). It works directly using WP-CLI.
 
@@ -15,8 +15,8 @@ This script allows you to install WordPress on your dedicated server or VPS with
 * [WP-CLI](https://wp-cli.org/) installed on your server (`/usr/local/bin/wp`)
 
 ## 🚀 How to Use
-1. Download the `wp-install.php` file from this repository and upload it to your server's `public_html` folder.
-2. Open `yourdomain.com/wp-install.php` in your browser.
+1. Download the `wp.php` file from this repository and upload it to your server's `public_html` folder.
+2. Open `yourdomain.com/wp.php` in your browser.
 3. Enter your database details and preferred WordPress admin password.
 4. Click the **INSTALL NOW** button.
 5. Save the login details displayed after installation and click **DELETE THIS FILE** to ensure security.
